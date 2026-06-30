@@ -1,0 +1,5 @@
+# Don't accidentally commit anything sensitive
+.env
+*.log
+.DS_Store
+Thumbs.db

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <div class="container">
+        <h1>Weather App</h1>
+
+        <!-- Search -->
+        <div class="search-box">
+            <input type="text" id="cityInput" placeholder="Enter city name..." />
+            <button id="searchBtn">Search</button>
+        </div>
+
+        <!-- Error message -->
+        <p id="errorMsg" class="error hidden"></p>
+
+        <!-- Loading -->
+        <p id="loadingMsg" class="loading hidden">Fetching weather...</p>
+
+        <!-- Weather Card -->
+        <div id="weatherCard" class="weather-card hidden">
+            <h2 id="cityName"></h2>
+            <img id="weatherIcon" src="" alt="weather icon" />
+            <p id="description"></p>
+            <h3 id="temperature"></h3>
+
+            <div class="details">
+                <div class="detail-item">
+                    <span>Feels Like</span>
+                    <span id="feelsLike"></span>
+                </div>
+                <div class="detail-item">
+                    <span>Humidity</span>
+                    <span id="humidity"></span>
+                </div>
+                <div class="detail-item">
+                    <span>Wind Speed</span>
+                    <span id="windSpeed"></span>
+                </div>
+                <div class="detail-item">
+                    <span>Pressure</span>
+                    <span id="pressure"></span>
+                </div>
+                <div class="detail-item">
+                    <span>Visibility</span>
+                    <span id="visibility"></span>
+                </div>
+                <div class="detail-item">
+                    <span>Sunrise</span>
+                    <span id="sunrise"></span>
+                </div>
+                <div class="detail-item">
+                    <span>Sunset</span>
+                    <span id="sunset"></span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Search History -->
+        <div id="historySection" class="history-section hidden">
+            <h4>Recent Searches</h4>
+            <div id="historyList" class="history-list"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
